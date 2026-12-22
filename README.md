@@ -1,10 +1,12 @@
-# YouTube Toolkit · YouTube 桌面增强
+# YouTube Enhanced Toolkit
+
+**搜索筛选、频道整理、播放控制与高音质音轨**
 
 适用于 Firefox 桌面版的 YouTube 和 YouTube Music 扩展。可以调整搜索结果、整理频道内容，也可以在播放视频时直接查看简介、评论和队列。
 
 ## 安装与更新
 
-首个签名版本准备中。发布后可在 [Releases](https://github.com/Alexa-Lin/YouTube-Toolkit/releases) 下载由 Mozilla 签名的 `.xpi` 文件。请使用桌面版 Firefox 140 或更高版本。
+首个签名版本准备中。发布后可在 [Releases](https://github.com/Alexa-Lin/YouTube-Enhanced-Toolkit/releases) 下载由 Mozilla 签名的 `.xpi` 文件。请使用桌面版 Firefox 140 或更高版本。
 
 1. 如果正在使用同名 Tampermonkey 脚本，请先停用它，避免重复加载。
 2. 打开 Firefox 的 `about:addons`，点击齿轮菜单，选择「从文件安装附加组件」，打开下载的 XPI。
